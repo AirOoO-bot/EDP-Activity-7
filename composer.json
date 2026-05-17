@@ -1,0 +1,6 @@
+{
+    "name": "tutoroo/activity5",
+    "require": {
+        "phpoffice/phpspreadsheet": "^5.7"
+    }
+}
